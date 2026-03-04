@@ -1,0 +1,12 @@
+#!/bin/sh
+# Hook commit-msg de Riego: rechaza los mensajes que no siguen Conventional Commits.
+# Git le pasa la ruta del fichero con el mensaje; si el hook termina con un código distinto de 0, no hay commit.
+primera=$(head -n 1 "$1")
+if echo "$primera" | grep -Eq '^(Merge|Revert) '; then
+  exit 0
+fi
+if ! echo "$primera" | grep -Eq '^(feat|fix|docs|test|refactor|chore)(\(.+\))?!?: .+'; then
+  echo "commit-msg: el asunto debe empezar por feat:, fix:, docs:, test:, refactor: o chore:" >&2
+  echo "commit-msg: recibido: $primera" >&2
+  exit 1
+fi
