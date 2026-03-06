@@ -18,7 +18,7 @@ function litrosPorDia(cultivo, m2, temperatura = 20) {
 }
 
 function litrosPorSemana(cultivo, m2, temperatura) {
-  return litrosPorDia(cultivo, m2, temperatura) * 7;
+  return litrosPorDia(cultivo, m2) * 7;
 }
 
 module.exports = { litrosPorDia, litrosPorSemana };
