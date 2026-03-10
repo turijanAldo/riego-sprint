@@ -20,3 +20,5 @@ Calcula los litros de agua que necesita cada bancal de la cooperativa Huertos de
 | calabaza | 7                   |
 
 Con mas de 30 grados se riega un 20 % mas.
+
+Se riega a las 7:00 y a las 20:00.
