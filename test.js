@@ -14,3 +14,4 @@ igual(litrosPorDia('tomate', 10, 35), 60);
 igual(litrosPorDia('calabaza', 2), 14);
 igual(litrosPorDia('judia', 5), 20);
 igual(litrosPorDia('haba', 2), 6);
+igual(require('./riego').litrosPorSemana('tomate', 10, 35), 420);
